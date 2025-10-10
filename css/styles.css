@@ -1,0 +1,65 @@
+/* site_antoniaLòpez */
+:root {
+  /* Mode 1 */
+  /* color */
+  --bg-color: #ffffff;
+  --color-card: #f5f5f5;
+  --text-color: #6b3454;
+}
+body.dark{
+  --bg-color: #1d181b;
+  --color-card: #343033;
+  --text-color: #7f6373;
+}
+
+body{
+    /* esre atributo espera pintar el fondo*/
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.contenedor{
+    width: 1440px;
+    margin: auto;
+    box-sizing: border-box;
+}
+.card{
+    width: 20%;
+    margin: 2%;
+    float: left;
+    height: 300px;
+    background-color: #f5f5f5;
+}
+h1{
+    font-family:"Poppins", sans-serif;
+    font-size: 45px;
+    text-align: center;
+}
+@media(max-width: 1024px) {
+body{
+    background-color: #c78fb7;
+}
+.contenedor{
+    width: 100%;
+}
+.card{
+    width: 100%;
+    margin: 20px 0 50px 0;
+}
+}
+#toggle-theme{
+    padding:8px 16px;
+    border: none;
+    font-size: 16px;
+    font-weight: 800;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #e39bbf;
+    color: #6b3454;
+    display: block;
+    transition: background-color 0,3, transform 0.3s;
+}
+#toggle-theme:hover{
+    background-color:#eec2e1;
+    transform: scale(1.05);
+}
